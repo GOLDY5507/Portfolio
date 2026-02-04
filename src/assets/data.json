@@ -1,0 +1,21 @@
+{
+    "projects": [
+      {
+        "date": "7/12/2025",
+        "title": "XCrypto",
+        "description": "XCrypto is a responsive cryptocurrency tracking application that displays real-time prices, market trends, and detailed insights of digital assets using live API data and interactive charts.",
+        "url": "https://crypto-currency-app-goldy-project.netlify.app/",
+        "imgSrc": "https://img.freepik.com/free-vector/cryptocurrency-bitcoin-golden-coin-background_1017-31505.jpg?t=st=1744376093~exp=1744379693~hmac=a82224cd14382c8b1a816406a11ec76ce425dbc8c20f49aaaf502989735568a5&w=996"
+      },
+  
+      
+      {
+        "date": "20/01/2026",
+        "title": "PORTFOLIO",
+        "description": "This is the sample description about the project details. The more details the more details and evenually more details because I don't have anything to write",
+        "url": "/",
+        "imgSrc": "https://cdn.pixabay.com/photo/2020/03/19/21/25/cactus-4948833_960_720.jpg"
+      }
+    ]
+  }
+
